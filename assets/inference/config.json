@@ -1,0 +1,20 @@
+{
+  "architectures": [
+    "TessSamModel"
+  ],
+  "model_type": "tess",
+  "hidden_size": 1024,
+  "mm_extractor_scale": "large",
+  "sam_scale": "huge",
+  "out_dim": 256,
+  "hnrcl_dim": 256,
+  "text_tail_pooling": "mean",
+  "msc_multi_scale": true,
+  "msc_ms_fuse": "concat_conv",
+  "msc_num_slots": 4,
+  "msc_use_text_slot_init": true,
+  "use_msc_mask_prompt": true,
+  "prompt_use_hnrcl_text": true,
+  "sces_use_channel": true,
+  "sces_use_spatial": true
+}

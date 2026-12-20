@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
+
+# local artifacts
+runs/
+infer/
+checkpoints/
+*.log
+nohup.out
+
+# weights
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local research material
+*.pdf
+*.jsonl
+image_disjoint_audit.json
+args.json
+*.partial
+datasets/
+data/
+*.p
